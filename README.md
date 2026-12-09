@@ -1,4 +1,4 @@
-# GS Digital Shadow Recon (GSDSR)
+# GS Digital Shadow Recon (GS D.S.R)
 
 ![GS Digital Shadow Recon — GhostStrats](GSDSR-Artwork.webp)
 
